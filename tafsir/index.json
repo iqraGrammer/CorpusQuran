@@ -1,0 +1,51 @@
+{
+ "version": 1,
+ "books": [
+  {
+   "id": 920001,
+   "slug": "saadi-ur",
+   "name": "Tafsir As-Saadi",
+   "author": "ʿAbd al-Raḥmān al-Saʿdī · Taisīr al-Karīm al-Raḥmān",
+   "language": "urdu",
+   "aliasNote": "اس آیت کی تفسیر آیت {verse} کے ساتھ بیان کی گئی ہے؛ تفصیل درج ذیل ہے۔"
+  },
+  {
+   "id": 920002,
+   "slug": "saadi-fa",
+   "name": "Tafsir As-Saadi",
+   "author": "ʿAbd al-Raḥmān al-Saʿdī · Taisīr al-Karīm al-Raḥmān",
+   "language": "persian",
+   "aliasNote": "تفسیر این آیه همراه با آیه {verse} آمده است؛ توضیح در ادامه می‌آید."
+  },
+  {
+   "id": 920003,
+   "slug": "saadi-tr",
+   "name": "Tafsir As-Saadi",
+   "author": "ʿAbd al-Raḥmān al-Saʿdī · Taisīr al-Karīm al-Raḥmān",
+   "language": "turkish",
+   "aliasNote": "Bu ayetin tefsiri {verse} ayetiyle birlikte ele alınmıştır; açıklama aşağıdadır."
+  },
+  {
+   "id": 920004,
+   "slug": "jalalayn-en",
+   "name": "Tafsir al-Jalalayn",
+   "author": "al-Maḥallī & al-Suyūṭī",
+   "language": "english",
+   "aliasNote": "Al-Jalalayn treats this verse together with {verse}; the commentary follows."
+  },
+  {
+   "id": 920005,
+   "slug": "mukhtasar-en",
+   "name": "Al-Mukhtasar",
+   "author": "Tafsir Center for Quranic Studies",
+   "language": "english"
+  },
+  {
+   "id": 920006,
+   "slug": "tanwir-en",
+   "name": "Tanwir al-Miqbas",
+   "author": "Attributed to Ibn ʿAbbās (attribution disputed) · tr. Mokrane Guezzou",
+   "language": "english"
+  }
+ ]
+}
