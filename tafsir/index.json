@@ -46,6 +46,14 @@
    "name": "Tanwir al-Miqbas",
    "author": "Attributed to Ibn ʿAbbās (attribution disputed) · tr. Mokrane Guezzou",
    "language": "english"
+  },
+  {
+   "id": 920007,
+   "slug": "jalalayn-id",
+   "name": "Tafsir al-Jalalayn",
+   "author": "al-Maḥallī & al-Suyūṭī",
+   "language": "indonesian",
+   "aliasNote": "Ayat ini dibahas bersama ayat {verse}; uraiannya sebagai berikut."
   }
  ]
 }
