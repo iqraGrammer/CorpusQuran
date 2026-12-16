@@ -1,0 +1,105 @@
+{
+ "version": 1,
+ "surahs": {
+  "1": {
+   "bytes": 24241,
+   "sha256": "60539d44ef20788d5327d85ecf53c4e25fcd1aa4207ed3ca9f2fd72cce45a544",
+   "verses": 7
+  },
+  "90": {
+   "bytes": 15871,
+   "sha256": "c2ee96e64eefa0cebd891e15a7781dd1988ed01ce759cf2a51b9b05ecae18133",
+   "verses": 7
+  },
+  "92": {
+   "bytes": 15657,
+   "sha256": "d366c8b206ba593db8055204d93b04d95f016bb3ecc184ec95cdf669f68b3bc0",
+   "verses": 8
+  },
+  "93": {
+   "bytes": 20887,
+   "sha256": "2b1450e3ff57c654e3b5f3de4fa1cb5251454eb36675b4229f9cefc76a15d636",
+   "verses": 10
+  },
+  "96": {
+   "bytes": 21227,
+   "sha256": "929c0dc0f6424a3a2368c2c409a10d26a15ba90f82d272df5e40cf5b29df1c57",
+   "verses": 12
+  },
+  "100": {
+   "bytes": 20709,
+   "sha256": "52fe7a275abd1aa06bc70435129c0af48f35c663599144423e2303352a778638",
+   "verses": 11
+  },
+  "101": {
+   "bytes": 20354,
+   "sha256": "df6ab70312c89df0de6dc7796e45fbdb64af4e5acd2760ecf7b828c615f8be51",
+   "verses": 11
+  },
+  "102": {
+   "bytes": 17477,
+   "sha256": "bcf7843696d6a4f74591cceaf4c81e8f6251c81bebf56c7f75439814ad4ddf79",
+   "verses": 8
+  },
+  "103": {
+   "bytes": 7636,
+   "sha256": "1305d6e8209631325553eeb9cad75403dc3fc92d4cb4235071cad5c136dadf63",
+   "verses": 3
+  },
+  "104": {
+   "bytes": 17993,
+   "sha256": "d4694d2caf01c93d48952c2fe26d1bb445d5701c47b4c6d221b74dc463b6916e",
+   "verses": 9
+  },
+  "105": {
+   "bytes": 13778,
+   "sha256": "ea7659854fb81898684dc7243932fb90e7f2cce3aab48232f0589062b3361834",
+   "verses": 5
+  },
+  "106": {
+   "bytes": 10515,
+   "sha256": "a10e2ebabe59ea741c616e7214b5614885541c2342abc1890608639547acc5d8",
+   "verses": 4
+  },
+  "107": {
+   "bytes": 16108,
+   "sha256": "436f77728b119345cdede09af9a21b66a6ac48bad820e3e3a4a25ea301c113fd",
+   "verses": 7
+  },
+  "108": {
+   "bytes": 9482,
+   "sha256": "450a1f199ccc74b0cc820179b907c85ca8d7eb481d6460284291ebe4c19c16ad",
+   "verses": 3
+  },
+  "109": {
+   "bytes": 11865,
+   "sha256": "9fcbff22fa6c16526679221ba21d8d9fe2c53894059ddf6be025dafc83a41f7d",
+   "verses": 6
+  },
+  "110": {
+   "bytes": 8328,
+   "sha256": "abbdfa1709ec571feb347a9afd8c89aa27d2daa56dd583ed7062a1be6be106a0",
+   "verses": 3
+  },
+  "111": {
+   "bytes": 13350,
+   "sha256": "599235e0915ff9d01ba9e97e20438a0bd9372679124444d14793fd56e707a946",
+   "verses": 5
+  },
+  "112": {
+   "bytes": 11030,
+   "sha256": "64b1f8f749b11e27365ebdf28109eada359922eb3bc8217cd6ff73a095ad1826",
+   "verses": 4
+  },
+  "113": {
+   "bytes": 12306,
+   "sha256": "9ab9462a9ffcbb5c1ab19dbb6881b5addcb5256be073de40005f93921e1c4486",
+   "verses": 5
+  },
+  "114": {
+   "bytes": 10903,
+   "sha256": "7bf68074c351348204232b19bacd7caca11f128929c4d9136191dae4b2b1df00",
+   "verses": 6
+  }
+ }
+}
