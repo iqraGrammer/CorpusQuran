@@ -16,10 +16,25 @@
    "sha256": "e3838782e78ae20de6bca000f0e83d240f04581c7844accde14857c064bec022",
    "verses": 11
   },
+  "64": {
+   "bytes": 22930,
+   "sha256": "8f322d524c094be3f8052bbf49019b1435898ae170edd037615047deab19a31b",
+   "verses": 18
+  },
+  "66": {
+   "bytes": 16318,
+   "sha256": "e84a18e65a4151a8c7d39482d683e1565e121dfb7182d6e6aa42fb31f9c9ad00",
+   "verses": 12
+  },
   "67": {
    "bytes": 29623,
    "sha256": "d36c7793faaa3b1f93ff7dd004d665fcd438e0fc20cf4217c9d9d0836bef1de7",
    "verses": 30
+  },
+  "68": {
+   "bytes": 49778,
+   "sha256": "ba9df1fe042ec032f9744cac5785ac16c6919175d690334904f183b53119f5ec",
+   "verses": 52
   },
   "69": {
    "bytes": 42485,
