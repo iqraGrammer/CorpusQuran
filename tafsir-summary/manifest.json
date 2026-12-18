@@ -11,6 +11,16 @@
    "sha256": "eb4c5693634b253c81f08bb24bf3b0ccbb4c5e15f1b572f41d30928cecad198b",
    "verses": 41
   },
+  "30": {
+   "bytes": 131242,
+   "sha256": "8d2a9803cad551aaf686bb665a7c1e1f0ea209ea7da873f3a39b8fdd57391c5c",
+   "verses": 60
+  },
+  "31": {
+   "bytes": 78276,
+   "sha256": "a3c517fcea37fd92640223fd056d3207d57b05a9a7b7128512a1323ac26fac4d",
+   "verses": 34
+  },
   "50": {
    "bytes": 49419,
    "sha256": "fff283dbcb8aff617867d889505d4b714370cdc7f4a0a218e5578c6003d6b875",
@@ -31,15 +41,35 @@
    "sha256": "37fd9b67de4ced9f291e049731786500c0470fcb8c7c7c71ef80b52bb1aba6ad",
    "verses": 78
   },
+  "60": {
+   "bytes": 16709,
+   "sha256": "3e961529ac04b5ff6612f5224f0976b7730b5f7660a5c0200c1a83f408fed820",
+   "verses": 13
+  },
+  "61": {
+   "bytes": 17210,
+   "sha256": "744113114206fb2fcb1298565a6966abeb3dd9fb68bf776ca559fbae25e0ced7",
+   "verses": 14
+  },
   "62": {
    "bytes": 14962,
    "sha256": "e3838782e78ae20de6bca000f0e83d240f04581c7844accde14857c064bec022",
+   "verses": 11
+  },
+  "63": {
+   "bytes": 12855,
+   "sha256": "9ccf2e875733ba61458e836f4326f53a3664ffb462565a60763cfafc3350be44",
    "verses": 11
   },
   "64": {
    "bytes": 22930,
    "sha256": "8f322d524c094be3f8052bbf49019b1435898ae170edd037615047deab19a31b",
    "verses": 18
+  },
+  "65": {
+   "bytes": 14903,
+   "sha256": "9c3e0af0ea2877029498ec416460d7799b3b066bba3056930bcfe83c2d6f9625",
+   "verses": 12
   },
   "66": {
    "bytes": 16318,
