@@ -1,0 +1,10 @@
+Mu'jam Maqayis al-Lughah (Ibn Faris) and Al-Mufradat fi Gharib al-Quran (al-Raghib al-Isfahani)
+Data: Furqan Apps, "quran-app-data" - https://github.com/app-furqan/quran-app-data
+Licence: Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)
+         https://creativecommons.org/licenses/by-nd/4.0/  (full text of their LICENSE file: LICENSE.txt)
+Copyright (c) 2025 Furqan Apps.
+
+These files are THE SAME DATABASES as published by Furqan Apps. No change has been made to their contents:
+only the delivery wrapper differs (each .db was compressed with gzip instead of tar.xz; decompressing gives a file
+identical to the original - see dbSha256 in manifest.json).
+The app reads the Arabic text only; the English and Urdu columns in these databases are not used.

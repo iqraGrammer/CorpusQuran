@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "source": "https://github.com/app-furqan/quran-app-data",
+  "license": "CC BY-ND 4.0",
+  "files": {
+    "ibn_faris.db.gz": {
+      "bytes": 9642275,
+      "sha256": "ad1b6dc7debe9ba58b7a9675006cde3b87f0067dc700823a29587d17b6b58dc8",
+      "dbSha256": "9217becf168219638990dcd91a34eb974b054eada80c15066b0ab535b00db04a"
+    },
+    "raghib_mufradat.db.gz": {
+      "bytes": 3565888,
+      "sha256": "ffd0348fae9349683f9f2d26e2c4aea3834c175936b368268516ba3d9073faff",
+      "dbSha256": "4ca9137bdf54da5bc5fc2d27e16d595893579cbdd16bc7998fc78dc6aa7a432c"
+    }
+  }
+}
