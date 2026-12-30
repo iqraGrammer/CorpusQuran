@@ -1,0 +1,5 @@
+Lane's Arabic-English Lexicon (1863–1893), digital text.
+Text provided by Perseus Digital Library, with funding from The U.S. Department of Education and The Max Planck Society.
+Original version available for viewing and download at http://www.perseus.tufts.edu/hopper/.
+This text may be freely distributed, subject to: credit Perseus as above; leave this availability statement intact; offer Perseus any modifications you make.
+Modifications: Arabic converted from Perseus' transliteration to Arabic script; XML converted to HTML; entries indexed by root.

@@ -88,26 +88,10 @@
    "aliasNote": "تُفسَّر هذه الآية مع الآية {verse}؛ والشرح فيما يلي."
   },
   {
-   "id": 920012,
-   "slug": "saadi-ar",
-   "name": "Tafsir As-Saadi",
-   "author": "عبد الرحمن السعدي · تيسير الكريم الرحمن",
-   "language": "arabic",
-   "aliasNote": "تُفسَّر هذه الآية مع الآية {verse}؛ والشرح فيما يلي."
-  },
-  {
    "id": 920013,
    "slug": "baghawi-ar",
    "name": "Tafsir al-Baghawi",
    "author": "الحسين البغوي · معالم التنزيل",
-   "language": "arabic",
-   "aliasNote": "تُفسَّر هذه الآية مع الآية {verse}؛ والشرح فيما يلي."
-  },
-  {
-   "id": 920014,
-   "slug": "jalalayn-ar",
-   "name": "Tafsir al-Jalalayn",
-   "author": "المحلي والسيوطي · تفسير الجلالين",
    "language": "arabic",
    "aliasNote": "تُفسَّر هذه الآية مع الآية {verse}؛ والشرح فيما يلي."
   }
