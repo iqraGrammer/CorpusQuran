@@ -54,6 +54,62 @@
    "author": "al-Maḥallī & al-Suyūṭī",
    "language": "indonesian",
    "aliasNote": "Ayat ini dibahas bersama ayat {verse}; uraiannya sebagai berikut."
+  },
+  {
+   "id": 920008,
+   "slug": "razi-ar",
+   "name": "Tafsir al-Razi",
+   "author": "فخر الدين الرازي · مفاتيح الغيب",
+   "language": "arabic",
+   "aliasNote": "تُفسَّر هذه الآية مع الآية {verse}؛ والشرح فيما يلي."
+  },
+  {
+   "id": 920009,
+   "slug": "tabari-ar",
+   "name": "Tafsir al-Tabari",
+   "author": "أبو جعفر الطبري · جامع البيان",
+   "language": "arabic",
+   "aliasNote": "تُفسَّر هذه الآية مع الآية {verse}؛ والشرح فيما يلي."
+  },
+  {
+   "id": 920010,
+   "slug": "qurtubi-ar",
+   "name": "Tafsir al-Qurtubi",
+   "author": "محمد القرطبي · الجامع لأحكام القرآن",
+   "language": "arabic",
+   "aliasNote": "تُفسَّر هذه الآية مع الآية {verse}؛ والشرح فيما يلي."
+  },
+  {
+   "id": 920011,
+   "slug": "ibn-kathir-ar",
+   "name": "Tafsir Ibn Kathir",
+   "author": "إسماعيل بن كثير · تفسير القرآن العظيم",
+   "language": "arabic",
+   "aliasNote": "تُفسَّر هذه الآية مع الآية {verse}؛ والشرح فيما يلي."
+  },
+  {
+   "id": 920012,
+   "slug": "saadi-ar",
+   "name": "Tafsir As-Saadi",
+   "author": "عبد الرحمن السعدي · تيسير الكريم الرحمن",
+   "language": "arabic",
+   "aliasNote": "تُفسَّر هذه الآية مع الآية {verse}؛ والشرح فيما يلي."
+  },
+  {
+   "id": 920013,
+   "slug": "baghawi-ar",
+   "name": "Tafsir al-Baghawi",
+   "author": "الحسين البغوي · معالم التنزيل",
+   "language": "arabic",
+   "aliasNote": "تُفسَّر هذه الآية مع الآية {verse}؛ والشرح فيما يلي."
+  },
+  {
+   "id": 920014,
+   "slug": "jalalayn-ar",
+   "name": "Tafsir al-Jalalayn",
+   "author": "المحلي والسيوطي · تفسير الجلالين",
+   "language": "arabic",
+   "aliasNote": "تُفسَّر هذه الآية مع الآية {verse}؛ والشرح فيما يلي."
   }
  ]
 }
